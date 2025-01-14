@@ -1,0 +1,1 @@
+Write how to cure / dry meats

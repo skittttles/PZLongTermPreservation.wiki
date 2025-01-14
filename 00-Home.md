@@ -4,4 +4,5 @@ This mod currently adds new ways to preserve food off-grid in Project Zomboid as
 Read the pages on the side for more information about all current mechanics added
 
 Please send any suggestions / issues to the Steam comments linked below
+
 [Checkout mod here](https://steamcommunity.com/sharedfiles/filedetails/?id=3406392630)
